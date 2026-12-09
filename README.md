@@ -1,5 +1,9 @@
 # mancer-linux
 
+[![Licença: MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-yellow.svg)](LICENSE)
+
+🇺🇸 [Read in English](README.en.md)
+
 Driver para Linux que mostra a temperatura e o uso da CPU e da GPU no display dos water coolers **MANCER**.
 
 No Windows, essa função vem do software oficial da MANCER (MANCER V1.1 / SendTemp). Este projeto faz o mesmo no Linux: um script Python sem dependências extras que roda como serviço systemd.
@@ -108,4 +112,10 @@ Para verificar a montagem do pacote: `python3 mancer-linux.py --selftest`.
 
 ## Licença
 
-[MIT](LICENSE)
+Este projeto está sob a **Licença MIT**. Copyright (c) 2026 vbmcpy.
+
+Você pode usar, copiar, modificar, mesclar, publicar, distribuir, sublicenciar e vender cópias deste software, inclusive para fins comerciais, desde que o aviso de copyright e o texto da licença sejam mantidos em todas as cópias ou partes substanciais do software.
+
+O software é fornecido "no estado em que se encontra", sem garantia de nenhum tipo. Os autores não se responsabilizam por nenhum dano decorrente do seu uso, inclusive ao seu hardware.
+
+Texto completo (em inglês, que é a versão válida): [LICENSE](LICENSE).
