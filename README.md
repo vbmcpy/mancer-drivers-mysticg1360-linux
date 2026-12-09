@@ -29,7 +29,7 @@ Os valores são atualizados uma vez por segundo.
 ## Instalação
 
 ```bash
-git clone https://github.com/vbmcpy/mancer-linux.git
+git clone https://github.com/vbmcpy/mancer-drivers-mysticg1360-linux.git mancer-linux
 cd mancer-linux
 
 # 1. Veja se os valores estão sendo lidos (não envia nada ao cooler)
