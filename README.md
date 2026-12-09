@@ -105,3 +105,7 @@ O cooler é um dispositivo USB HID (`0xAA88:0x8666`). A cada ciclo, o script esc
 | 7–23 | `0` |
 
 Para verificar a montagem do pacote: `python3 mancer-linux.py --selftest`.
+
+## Licença
+
+[MIT](LICENSE)
